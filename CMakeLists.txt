@@ -16,6 +16,7 @@ set(CMAKE_CXX_FLAGS_RELEASE "-O3")
 add_executable(binomial_pricer
     src/main.cpp
     src/binomial.cpp
+    src/menu.cpp
 )
 target_include_directories(binomial_pricer PRIVATE include)
 

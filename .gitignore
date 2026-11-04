@@ -1,0 +1,41 @@
+# Build directories (CMake)
+build/
+build-*/
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+binomial_pricer.zip
+
+# Editor / OS files
+.vscode/
+*.swp
+.DS_Store
+
+# Python caches from the plotting script
+__pycache__/

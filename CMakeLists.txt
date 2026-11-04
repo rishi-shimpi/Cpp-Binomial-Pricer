@@ -26,3 +26,10 @@ add_executable(run_tests
     src/binomial.cpp
 )
 target_include_directories(run_tests PRIVATE include)
+
+# Parameter sweeps for the experiments (prints CSV to standard output)
+add_executable(sweep
+    src/sweep.cpp
+    src/binomial.cpp
+)
+target_include_directories(sweep PRIVATE include)

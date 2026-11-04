@@ -15,5 +15,6 @@ set(CMAKE_CXX_FLAGS_RELEASE "-O3")
 # Interactive menu-based pricer
 add_executable(binomial_pricer
     src/main.cpp
+    src/binomial.cpp
 )
 target_include_directories(binomial_pricer PRIVATE include)

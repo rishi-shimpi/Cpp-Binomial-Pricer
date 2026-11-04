@@ -18,3 +18,10 @@ add_executable(binomial_pricer
     src/binomial.cpp
 )
 target_include_directories(binomial_pricer PRIVATE include)
+
+# Automated checks against reference values and limiting cases
+add_executable(run_tests
+    src/tests.cpp
+    src/binomial.cpp
+)
+target_include_directories(run_tests PRIVATE include)
